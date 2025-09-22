@@ -1,0 +1,28 @@
+# Gemini CLI ignore rules
+#
+# Lines starting with '#' are comments.
+# Each line is a glob pattern.
+
+# Build output directories
+Debug/
+Release/
+
+# Old Visual C++ 6.0 project files (user-specific or generated)
+*.ncb
+*.opt
+*.plg
+*.clw
+*.aps
+*.positions
+
+# Compressed files
+*.zip
+
+# Common build artifacts and intermediate files
+*.obj
+*.pch
+*.pdb
+*.ilk
+*.bsc
+*.res
+*.sbr
